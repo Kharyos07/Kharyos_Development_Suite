@@ -1,0 +1,33 @@
+# Virtual Environment
+venv/
+/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE folders
+.vscode/
+.idea/
+
+#all .tar and .pt heavy files
+*.tar
+*.pt
+
+##test_a_model
+
+test_a_model/Model/*
+test_a_model/Test_Video/*
+
+!test_a_model/Model/.gitkeep
+!test_a_model/Test_Video/.gitkeep
+
+
+#rtsp_recorder
+
+rtsp_recorder/output/*
+!rtsp_recorder/output/.gitkeep
+
+#yolov8_trainer
+yolov8_trainer/dataset/*
+!yolov8_trainer/dataset/.gitkeep
